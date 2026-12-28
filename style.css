@@ -1,0 +1,21 @@
+body {
+	border: 2px;
+	border-color: white;
+	border-style: solid;
+	padding: 10px;
+	font-size: 30px;
+	font-family: "Jersey 25", sans-serif;
+	background-color: #1a1a1a;
+	color: white;
+	margin: 20px;
+	line-height: 1.05;
+}
+
+p {
+	margin: 0 0 0 0;
+}
+
+a {
+	text-decoration: none;
+	color: cornflowerblue;
+}
