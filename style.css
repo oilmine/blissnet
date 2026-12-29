@@ -28,7 +28,12 @@ body {
 }
 
 #nav a:hover {
+	text-decoration: none;
 	color: #98b9f5;
+}
+
+#btn {
+	text-decoration: none;
 }
 
 p {
@@ -38,6 +43,10 @@ p {
 a {
 	text-decoration: none;
 	color: cornflowerblue;
+}
+
+a:hover {
+	text-decoration: underline wavy cornflowerblue 0.15rem;
 }
 
 hr {
