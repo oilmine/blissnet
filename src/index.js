@@ -1,8 +1,9 @@
 const NAVBAR_HTML = `
-  <nav class="navbar">
-    <a href="/">Home</a>
-    <a href="/about">About</a>
-    <a href="/contact">Contact</a>
+  <nav>
+    <p style="margin-right: 900px">BlissNet</p>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact</a>
+    <a href="tech.html">Tech</a>
   </nav>
 `;
 
