@@ -1,6 +1,6 @@
 const NAVBAR_HTML = `
     <div id="nav">
-      <a style="color: #98b9f5" href="index">BlissNet</a>
+      <a style="color: #b8cdf5" href="index">BlissNet</a>
       <a href="contact">Contact</a>
       <a href="tech">Tech</a>
       <a href="web">Web</a>
