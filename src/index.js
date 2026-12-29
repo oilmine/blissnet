@@ -1,10 +1,10 @@
 const NAVBAR_HTML = `
-  <nav>
-    <p style="margin-right: 900px">BlissNet</p>
-    <a href="index.html">Home</a>
-    <a href="contact.html">Contact</a>
-    <a href="tech.html">Tech</a>
-  </nav>
+    <div id="nav">
+      <p style="margin-right: 900px">BlissNet</p>
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="tech.html">Tech</a>
+    </div>
 `;
 
 export default {
