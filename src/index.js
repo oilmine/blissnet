@@ -1,10 +1,10 @@
 const NAVBAR_HTML = `
     <div id="nav">
-      <p style="margin-right: 900px">BlissNet</p>
-      <a href="index.html">Home</a>
-      <a href="contact.html">Contact</a>
-      <a href="tech.html">Tech</a>
-      <a href="web.html">Web</a>
+      <p>BlissNet</p>
+      <a href="index">Home</a>
+      <a href="contact">Contact</a>
+      <a href="tech">Tech</a>
+      <a href="web">Web</a>
     </div>
 `;
 
