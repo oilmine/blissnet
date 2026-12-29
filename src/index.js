@@ -4,6 +4,7 @@ const NAVBAR_HTML = `
       <a href="index.html">Home</a>
       <a href="contact.html">Contact</a>
       <a href="tech.html">Tech</a>
+      <a href="web.html">Web</a>
     </div>
 `;
 
