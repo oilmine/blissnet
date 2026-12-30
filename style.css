@@ -73,3 +73,12 @@ hr {
 #content h3 {
 	margin-top: 0;
 }
+
+.scrollable-container {
+	overflow-y: auto;
+	/* Ensures scrolling remains active */
+	scrollbar-width: none;
+	/* Firefox, Chrome 121+, Safari 18.2+ */
+	-ms-overflow-style: none;
+	/* Legacy Edge and IE */
+}
