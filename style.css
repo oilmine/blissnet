@@ -1,10 +1,11 @@
 body {
-	font-size: 1.875rem;
+	font-size: 1.8rem;
 	font-family: "Jersey 25", sans-serif;
 	background-color: #1a1a1a;
 	color: white;
 	margin: 0.65rem;
-	line-height: 1.05;
+	line-height: 1;
+	border: none;
 }
 
 #content {
@@ -20,14 +21,12 @@ body {
 	justify-content: space-between;
 	align-items: center;
 	box-sizing: border-box;
-	gap: 1.875rem;
-	line-height: 0.3125rem;
-	border: none;
+	gap: 1.5rem;
+	line-height: 0;
 	padding-top: 3px;
 }
 
 #nav p {
-	margin: 0;
 	margin-right: auto;
 }
 
@@ -64,7 +63,6 @@ a:hover {
 }
 
 hr {
-	border: none;
 	border-top: 2px solid gray;
 }
 
@@ -72,13 +70,4 @@ hr {
 #content h2,
 #content h3 {
 	margin-top: 0;
-}
-
-.scrollable-container {
-	overflow-y: auto;
-	/* Ensures scrolling remains active */
-	scrollbar-width: none;
-	/* Firefox, Chrome 121+, Safari 18.2+ */
-	-ms-overflow-style: none;
-	/* Legacy Edge and IE */
 }
